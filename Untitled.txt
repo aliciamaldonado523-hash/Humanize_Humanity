@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Humanize Humanity | Compassionate Home Support</title>
+    <!-- Load Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Use a gentle, clean font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* Custom Tailwind Configuration for a calming palette */
+        :root {
+            --color-primary: #3b82f6; /* Soft Blue */
+            --color-secondary: #10b981; /* Calming Green */
+            --color-background: #f8fafc; /* Very Light Gray */
+            --color-text-dark: #1e293b; /* Dark Slate */
+            --color-text-light: #475569; /* Medium Gray */
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--color-background);
+            color: var(--color-text-dark);
+        }
+        .section-padding {
+            padding: 4rem 1.5rem;
+        }
+        .btn-primary {
+            background-color: var(--color-secondary);
+            transition: background-color 0.3s;
+        }
+        .btn-primary:hover {
+            background-color: #059669;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navigation Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-16">
+            <a href="#hero" class="text-2xl font-bold tracking-tight text-gray-800">Humanize Humanity</a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#mission" class="text-gray-600 hover:text-gray-900 transition duration-150">Our Mission</a>
+                <a href="#services" class="text-gray-600 hover:text-gray-900 transition duration-150">Services</a>
+                <a href="#contact" class="px-4 py-2 rounded-lg btn-primary text-white font-semibold shadow-md hover:shadow-lg transition duration-300">Get Discreet Help</a>
+            </nav>
+            <!-- Mobile Menu Button (Hamburger) - Not fully implemented for simplicity, but reserved -->
+            <button class="md:hidden text-gray-600 hover:text-gray-900 text-2xl">
+                &#9776;
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. HERO SECTION (Introductory Message) -->
+        <section id="hero" class="section-padding bg-gray-50 flex items-center min-h-[60vh]">
+            <div class="max-w-4xl mx-auto text-center">
+                <h1 class="text-5xl sm:text-6xl font-extrabold text-gray-900 mb-4 tracking-tight">
+                    Restoring Dignity, <br class="sm:hidden">One Home at a Time.
+                </h1>
+                <p class="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
+                    We are a non-judgmental partner providing compassionate cleaning and organization for homes struggling with life's overwhelming challenges.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#contact" class="px-8 py-3 rounded-xl btn-primary text-white font-bold text-lg shadow-xl hover:bg-green-700">
+                        Request Discreet Consultation
+                    </a>
+                    <a href="#services" class="px-8 py-3 rounded-xl bg-white border border-gray-300 text-gray-700 font-bold text-lg shadow-md hover:bg-gray-100">
+                        Explore Our Services
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. MISSION & ORIGIN STORY SECTION -->
+        <section id="mission" class="section-padding bg-white">
+            <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-start">
+                
+                <!-- Our Mission -->
+                <div>
+                    <h2 class="text-4xl font-bold mb-4 text-gray-800">Our Mission: Zero Judgment, Just Support</h2>
+                    <p class="text-lg text-gray-600 mb-6">
+                        We understand that a cluttered or untidy home is rarely a sign of laziness. More often, it is a symptom of life being truly overwhelming—whether due to illness, grief, mental health challenges, chronic disorganization, or simply the weight of life's demands.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-start space-x-3">
+                            <span class="text-2xl text-green-600">&#10003;</span>
+                            <p class="font-semibold text-lg text-gray-700">Zero Judgment: We approach every home with profound respect and understanding.</p>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <span class="text-2xl text-green-600">&#10003;</span>
+                            <p class="font-semibold text-lg text-gray-700">Discreet Professionalism: We are fully licensed, bonded, and insured. Your privacy is paramount.</p>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <span class="text-2xl text-green-600">&#10003;</span>
+                            <p class="font-semibold text-lg text-gray-700">A Tailored Pace: We work at your speed, focused on sustainability and mental well-being.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Founder's Story -->
+                <div class="bg-gray-50 p-6 sm:p-8 rounded-2xl shadow-lg border border-gray-100">
+                    <h3 class="text-2xl font-bold mb-4 text-gray-800 border-b pb-2">Meet the Founder: Our Origin Story</h3>
+                    <p class="italic text-gray-600 mb-4">
+                        "I witnessed, and personally experienced, how shame can isolate people and prevent them from asking for the help they desperately need. The standard cleaning industry often lacks the training, time, or patience required for these sensitive situations.
+                    </p>
+                    <p class="text-gray-700 mb-4">
+                        The realization was simple: What people needed wasn't just a clean floor, but a **compassionate presence** and a service built on dignity. I founded Humanize Humanity as a promise to remove the shame and offer a safe first step."
+                    </p>
+                    <p class="font-semibold text-right text-gray-800">
+                        — Alicia Maldonado, Founder
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. SERVICES SECTION -->
+        <section id="services" class="section-padding bg-blue-50">
+            <div class="max-w-6xl mx-auto text-center">
+                <h2 class="text-4xl font-bold mb-10 text-gray-800">Our Two Paths to Peace</h2>
+                <div class="grid md:grid-cols-2 gap-8">
+                    
+                    <!-- Standard Cleaning Package -->
+                    <div class="bg-white p-6 rounded-2xl shadow-xl hover:shadow-2xl transition duration-300 border-t-4 border-blue-500">
+                        <h3 class="text-2xl font-bold mb-3 text-blue-600">Standard Cleaning Package</h3>
+                        <p class="text-gray-600 mb-4">
+                            The reliable solution for maintenance, recurring cleaning, and general upkeep once your home is stabilized.
+                        </p>
+                        <ul class="text-left text-gray-700 space-y-2 list-none p-0">
+                            <li class="flex items-center"><span class="text-blue-500 mr-2">&bull;</span> Routine Dusting & Cobweb Removal</li>
+                            <li class="flex items-center"><span class="text-blue-500 mr-2">&bull;</span> Kitchen Counter & Exterior Appliance Wipe Down</li>
+                            <li class="flex items-center"><span class="text-blue-500 mr-2">&bull;</span> Complete Bathroom Cleaning & Sanitization</li>
+                            <li class="flex items-center"><span class="text-blue-500 mr-2">&bull;</span> Vacuuming & Mopping Hard Floors</li>
+                        </ul>
+                        <a href="#contact" class="mt-6 inline-block px-6 py-2 rounded-lg bg-blue-500 text-white font-semibold hover:bg-blue-600 transition">Book Standard Service</a>
+                    </div>
+
+                    <!-- Compassionate Care Package -->
+                    <div class="bg-white p-6 rounded-2xl shadow-xl hover:shadow-2xl transition duration-300 border-t-4 border-green-500">
+                        <h3 class="text-2xl font-bold mb-3 text-green-600">Compassionate Care Package</h3>
+                        <p class="text-gray-600 mb-4">
+                            For sensitive, overwhelming situations like chronic illness, depression, or deep clutter. A gentle, non-judgmental approach.
+                        </p>
+                        <ul class="text-left text-gray-700 space-y-2 list-none p-0">
+                            <li class="flex items-center"><span class="text-green-500 mr-2">&bull;</span> Non-Judgmental Decluttering & Organization Support</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-2">&bull;</span> Intensive Deep Cleaning (Ovens, Refrigerators, Walls)</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-2">&bull;</span> Removal of Excess Items & Trash (Pre-agreed)</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-2">&bull;</span> Emotional Support and Client-Paced Work</li>
+                        </ul>
+                        <a href="#contact" class="mt-6 inline-block px-6 py-2 rounded-lg btn-primary text-white font-semibold hover:bg-green-700 transition">Request Compassionate Care</a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. CONTACT / DISCREET INTAKE FORM SECTION -->
+        <section id="contact" class="section-padding bg-white">
+            <div class="max-w-3xl mx-auto">
+                <h2 class="text-4xl font-bold mb-4 text-center text-gray-800">Request Support: Contact Us Discreetly</h2>
+                <p class="text-lg text-gray-600 text-center mb-8">
+                    Reaching out is the hardest step. There is no judgment here—only support. Fill out this brief, confidential form and we will schedule a private phone consultation.
+                </p>
+
+                <div id="contactFormContainer" class="bg-gray-50 p-6 sm:p-8 rounded-2xl shadow-xl border border-gray-100">
+                    <form id="discreetIntakeForm" class="space-y-6">
+                        
+                        <!-- Contact Info -->
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Your Name (Required)</label>
+                            <input type="text" id="name" name="name" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-green-500 focus:border-green-500">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email (Required)</label>
+                            <input type="email" id="email" name="email" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-green-500 focus:border-green-500">
+                        </div>
+                        <div>
+                            <label for="phone" class="block text-sm font-medium text-gray-700 mb-1">Phone Number (Required for private consultation)</label>
+                            <input type="tel" id="phone" name="phone" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-green-500 focus:border-green-500">
+                        </div>
+
+                        <!-- Service Request -->
+                        <div>
+                            <label for="serviceType" class="block text-sm font-medium text-gray-700 mb-1">Which Service are you interested in?</label>
+                            <select id="serviceType" name="serviceType" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-green-500 focus:border-green-500">
+                                <option value="">-- Select One --</option>
+                                <option value="standard">Standard Cleaning Package</option>
+                                <option value="compassionate">Compassionate Care Package</option>
+                            </select>
+                        </div>
+                        
+                        <!-- Needs Description -->
+                        <div>
+                            <label for="needs" class="block text-sm font-medium text-gray-700 mb-1">Tell Us About Your Needs (Briefly)</label>
+                            <textarea id="needs" name="needs" rows="4" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-green-500 focus:border-green-500" placeholder="Example: 'I need a recurring standard clean' or 'I am feeling overwhelmed and need help with clutter/kitchen cleanup.'"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full py-3 rounded-xl btn-primary text-white font-bold text-lg shadow-lg hover:bg-green-700 transition">
+                            Submit Request & Take the First Step
+                        </button>
+                    </form>
+                    
+                    <!-- Success Message Display -->
+                    <div id="successMessage" class="hidden mt-6 p-4 bg-green-100 border-l-4 border-green-500 text-green-700 rounded-lg" role="alert">
+                        <p class="font-bold">Success!</p>
+                        <p>Thank you for reaching out. We treat your inquiry with the utmost privacy and will be in touch within 24 hours for your confidential consultation.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="text-lg font-semibold mb-2">Humanize Humanity</p>
+            <p class="text-sm text-gray-400">Restoring Dignity, One Home at a Time. &copy; 2025 Alicia Maldonado LLC.</p>
+            <p class="text-sm mt-4">
+                <a href="#mission" class="hover:text-green-400 mx-2">Mission</a> |
+                <a href="#services" class="hover:text-green-400 mx-2">Services</a> |
+                <a href="#contact" class="hover:text-green-400 mx-2">Contact</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for form handling -->
+    <script>
+        document.getElementById('discreetIntakeForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+            
+            const form = event.target;
+            const formData = new FormData(form);
+            const data = Object.fromEntries(formData.entries());
+
+            // In a real application, you would send this data to a server (e.g., Firebase/Firestore, or an email service).
+            // For this demonstration, we just log the data and show a success message.
+            console.log('--- Discreet Intake Form Submitted ---');
+            console.log(data);
+            console.log('-------------------------------------');
+
+            // Hide the form and show the success message
+            document.getElementById('contactFormContainer').classList.add('hidden');
+            document.getElementById('successMessage').classList.remove('hidden');
+
+            // Scroll to the success message
+            document.getElementById('successMessage').scrollIntoView({ behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>
